@@ -46,7 +46,8 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
-<img width="1600" height="712" alt="WhatsApp Image 2026-12-06 at 11 26 30 PM" src="https://github.com/user-attachments/assets/f6a5d03c-8018-4cac-b814-ee5e9da68589" />
+<img width="1600" height="712" alt="WhatsApp Image 2026-12-06 at 11 26 30 PM (1)" src="https://github.com/user-attachments/assets/8032e725-34fc-4c1a-9541-d86dd54b20a6" />
+
 
 ### Name: DHARSINI R
 ### Register Number: 26005256
